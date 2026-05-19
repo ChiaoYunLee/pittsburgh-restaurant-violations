@@ -170,14 +170,28 @@ Project/
 ├── requirements.txt              # Python dependencies
 ├── FinalReport_final.ipynb       # Notebook: preprocessing, visualization, analysis
 ├── images/                       # Exported figures referenced in this README
-│   ├── choropleth_total_violations.png
-│   ├── choropleth_pct_restaurants_with_violations.png
-│   ├── top5_Central_Business_District.png
-│   ├── pie_violation_categories.png
-│   ├── monthly_violations_count.png
-│   ├── monthly_total_severity.png
+│   ├── agegroup_mean_severity.png
 │   ├── agegroup_mean_violations.png
-│   └── avg_violations_chain_nonchain.png
+│   ├── avg_severity_chain_nonchain.png
+│   ├── avg_violations_chain_nonchain.png
+│   ├── choropleth_pct_restaurants_with_violations.png
+│   ├── choropleth_total_violations.png
+│   ├── diff_avg_severity.png
+│   ├── diff_avg_violations.png
+│   ├── monthly_total_severity.png
+│   ├── monthly_violations_count.png
+│   ├── pie_Central_Lawrenceville.png
+│   ├── pie_Central_Oakland.png
+│   ├── pie_Chateau.png
+│   ├── pie_Lower_Lawrenceville.png
+│   ├── pie_Shadyside.png
+│   ├── pie_violation_categories.png
+│   ├── share_improved_worsened_nochange_by_year.png
+│   ├── top5_Central_Business_District.png
+│   ├── top5_Central_Oakland.png
+│   ├── top5_North_Oakland.png
+│   ├── top5_South_Side_Flats.png
+│   └── top5_Squirrel_Hill_South.png
 ├── violations.csv                # Filtered violation records (Pittsburgh restaurants only)
 ├── geo.csv                       # Geocoded facility locations
 └── neighborhood.geojson          # Pittsburgh neighborhood boundary polygons
